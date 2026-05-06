@@ -4,5 +4,38 @@
 
 <div class="text-center">
     <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+    
+    <form action='@Url.Action("GuardarDatos", "Home")' method="POST" enctype="multipart/form-data">
+    <h2>Datos personales</h2>
+    <label>Nombre:</label>
+    <input type="text" name="nombre"><br>
+    <label>Edad:</label>
+    <input type="number" name="edad"><br>
+    <label>DNI:</label>
+    <input type="number" name="dni"><br>
+    <h2>Situacion laboral</h2>
+    <label>¿Actualmente trabaja?</label><br> 
+    Si: <input type="radio" name="tabajas" value="si"><br>  
+    No: <input type="radio" name="tabajas" value="no"><br>  
+    <label>Tipo de empleo</label><br> 
+    <select name="empleo">
+    <option value="Relación de dependencia">Relación de dependencia</option><br>  
+    <option value="Monotributista">Monotributista</option><br>  
+    <option value="Autónomo">Autónomo</option><br>  
+    <option value="Desempleado">Desempleado</option><br> 
+    </select>
+    <h2>Información económica</h2>
+    <label>Ingreso Mensual:</label>
+    <input type="number" name="ingreso"><br>
+    <label>¿Posee otras deudas?</label><br> 
+    Si: <input type="radio" name="deudas?" value="si"><br>  
+    No: <input type="radio" name="deudas?" value="no"><br>
+    <label>Seleccione cuales</label>
+    Tarjeta de crédito: <input type="checkbox" name="deuda" value="Tarjeta de crédito"><br>
+    Préstamo bancario: <input type="checkbox" name="deuda" value="Préstamo bancario"><br>
+    Préstamo informal: <input type="checkbox" name="deuda" value="Préstamo informal"><br>
+    <h2>Condiciones del préstamo</h2>
+    <label>Monto solicitado:</label>
+    <input type="number" name="monto"><br>
+    </form>
 </div>
