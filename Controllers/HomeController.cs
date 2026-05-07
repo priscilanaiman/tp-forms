@@ -32,11 +32,12 @@ public class HomeController : Controller
     {
         if(edad < 18 || trabajas == "no" || ingreso < 250.000 || monto <= ingreso * 5 || deudas = "si" || !terminos)
         {
-            return View()
+            ViewBag.apto = "no";
         }
         else
         {
-            return view()
+            ViewBag.apto = "si";
         }
+        return view(Devolucion)
     }
 }
