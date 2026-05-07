@@ -17,25 +17,35 @@
     <label>¿Actualmente trabaja?</label><br> 
     Si: <input type="radio" name="tabajas" value="si"><br>  
     No: <input type="radio" name="tabajas" value="no"><br>  
-    <label>Tipo de empleo</label><br> 
+    <label>Tipo de empleo</label>
     <select name="empleo">
-    <option value="Relación de dependencia">Relación de dependencia</option><br>  
-    <option value="Monotributista">Monotributista</option><br>  
-    <option value="Autónomo">Autónomo</option><br>  
-    <option value="Desempleado">Desempleado</option><br> 
+        <option value="Relación de dependencia">Relación de dependencia</option><br>  
+        <option value="Monotributista">Monotributista</option><br>  
+        <option value="Autónomo">Autónomo</option><br>  
+        <option value="Desempleado">Desempleado</option><br> 
     </select>
     <h2>Información económica</h2>
     <label>Ingreso Mensual:</label>
     <input type="number" name="ingreso"><br>
     <label>¿Posee otras deudas?</label><br> 
-    Si: <input type="radio" name="deudas?" value="si"><br>  
-    No: <input type="radio" name="deudas?" value="no"><br>
-    <label>Seleccione cuales</label>
-    Tarjeta de crédito: <input type="checkbox" name="deuda" value="Tarjeta de crédito"><br>
-    Préstamo bancario: <input type="checkbox" name="deuda" value="Préstamo bancario"><br>
-    Préstamo informal: <input type="checkbox" name="deuda" value="Préstamo informal"><br>
+    Si: <input type="radio" name="deudas" value="si"><br>  
+    No: <input type="radio" name="deudas" value="no"><br>
+    <label>Seleccione cuales</label><br>
+    Tarjeta de crédito: <input type="checkbox" name="Tarjeta_de_crédito" value="True"><br>
+    Préstamo bancario: <input type="checkbox" name="Préstamo_bancario" value="True"><br>
+    Préstamo informal: <input type="checkbox" name="Préstamo_informal" value="True"><br>
     <h2>Condiciones del préstamo</h2>
     <label>Monto solicitado:</label>
     <input type="number" name="monto"><br>
+    <label>Plazo de devolución</label> 
+    <select name="plazo">
+        <option value="6 meses">6 meses</option><br>  
+        <option value="12 meses">12 meses</option><br>  
+        <option value="24 meses">24 meses</option><br> 
+    </select>
+    <h2>Confirmación</h2>
+    <label>Acepta términos y condiciones:</label>
+    <input type="checkbox" name="terminos" value="true"><br>
+    <input type="submit" value="Enviar" name="Boton">
     </form>
 </div>
